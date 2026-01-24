@@ -12,9 +12,11 @@ a{
     text-decoration: none;
 }
 .container{
-    max-width: 1158;
+    width: 100%;
+    max-width: 1158px;
     padding: 0 15px 0 15px;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .logo{
@@ -178,6 +180,7 @@ ol{
 }
 img{
     display: block;
+    max-width: 100%;
 }
 .page-header{
     border-bottom: 1px solid #e7e9fc;
@@ -220,7 +223,6 @@ img{
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    gap: 32px;
 }
 .hero-section{
     padding-top: 188px;
@@ -261,7 +263,9 @@ img{
     display: flex;
     align-items: center;
     justify-content: center;
+    max-width: calc(100% - 3 * 24) / 4;
     gap: 24px;
+    padding: 120px 0;
 }
 .features-item{
     display: flex;
@@ -271,7 +275,7 @@ img{
     gap: 8px;
     width: 264px;
     height: 104px;
-    padding-top: 120px;
+    
 }
 .features-text{
     padding-bottom: 120px;
@@ -293,10 +297,12 @@ img{
 .team-list{
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
+    max-width: calc(100% - 3 * 24) / 4;
     gap: 24px;
     border-radus: 0 0 4px 4px;
     box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+    padding: 0 0 120px 0;
 }
 .team-item{
     display:flex;
@@ -321,7 +327,7 @@ img{
     margin: 120px auto 72px auto;
 }
 
-.portfolio-section{
+.portfolio-section {
     height: 1240px;
 }
 .portfolio-list{
@@ -331,8 +337,8 @@ img{
     flex-wrap: wrap;
     justify-content: center;
     height: 420px;
-   gap: 24px 48px;
-
+    row-gap: 48px;
+    column-gap: 24px;
 }
 .portfolio-item{
     display: flex;
